@@ -305,7 +305,7 @@ form.addEventListener("submit", (event) => {
   data.append("formID", jotformId);
   data.append("simple_spc", `${jotformId}-${jotformId}`);
   data.append("website", "");
-  data.append("q2_q2_fullname0[first]", fields.names.value);
+  data.append("q2_q2_fullname0[first]", fields.names.value.trim() || "nicht angegeben");
   data.append("q2_q2_fullname0[last]", "");
   data.append("q3_q3_email1", fields.email.value);
   data.append(
